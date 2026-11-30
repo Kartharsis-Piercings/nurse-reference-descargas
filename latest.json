@@ -1,5 +1,11 @@
 {
-  "version": "1.0.1",
-  "download_url": "https://github.com/Kartharsis-Piercings/nurse-reference-descargas/releases/latest/download/Nurse.Reference_1.0.0_x64-setup.exe",
-  "notes": "Versión inicial 1.0.1 de Nurse Reference"
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQTJvS1ZuQnEwQTBDZU9QcXhOcnp0TDBTZ0M1R0l6TE1kM0s0TkRuRVdoOGdUS2llZ0JnYXNES1hRd1d3WHhlcmFjOGREeVJQY3R5TC9yWjd1OUlmZUpEN21DVHBNVndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDcwMDMyCWZpbGU6TnVyc2UgUmVmZXJlbmNlXzEuMi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjIuMApZMUhUY1p3ODBBYkwzM2w1elA5c05zcXF3d2VrVU96bVZMVVZtT3lKSWRWQndhTmR6MnlUeE5CekZrbWRqRCtVWWluZ2pXM0lmSmlJS29wVER2cGpEdz09Cg==",
+                                             "url":  "https://github.com/Kartharsis-Piercings/nurse-reference-descargas/releases/download/v1.2.0/Nurse.Reference_1.2.0_x64-setup.exe"
+                                         }
+                  },
+    "pub_date":  "2026-11-30T20:29:45Z",
+    "version":  "1.2.0",
+    "notes":  "- Nuevo Auditor y Corrector de Formato (.docx)\n- Reparación automática de desplegables y citas para Microsoft Word\n- Barra superior optimizada"
 }
